@@ -1,0 +1,64 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "semi": false,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "printWidth": 80,
+  "sortPackageJson": false,
+  "sortImports": {
+    "newlinesBetween": false,
+    "customGroups": [
+      {
+        "groupName": "react-libs",
+        "elementNamePattern": [
+          "react",
+          "react/**",
+          "react-dom",
+          "react-dom/**",
+        ],
+      },
+      {
+        "groupName": "tanstack-libs",
+        "elementNamePattern": ["@tanstack/**"],
+      },
+      {
+        "groupName": "internal-lib",
+        "elementNamePattern": ["@/lib", "@/lib/**"],
+      },
+      {
+        "groupName": "internal-components",
+        "elementNamePattern": ["@/components", "@/components/**"],
+      },
+    ],
+    "groups": [
+      ["side_effect", "side_effect_style"],
+      { "newlinesBetween": true },
+      "react-libs",
+      "tanstack-libs",
+      "builtin",
+      "external",
+      { "newlinesBetween": true },
+      "internal-lib",
+      "internal-components",
+      "internal",
+      { "newlinesBetween": true },
+      ["parent", "sibling", "index"],
+      "style",
+      "unknown",
+    ],
+  },
+  "sortTailwindcss": {
+    "stylesheet": "www/src/styles.css",
+  },
+  "ignorePatterns": [
+    "**/node_modules/**",
+    "**/.pnpm-store/**",
+    "**/.cache/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/.turbo/**",
+    "**/.nitro/**",
+    "**/.output/**",
+    "www/src/routeTree.gen.ts",
+  ],
+}

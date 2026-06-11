@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+.turbo/
+.output/
+.nitro/
+*.log
+.DS_Store
+.env
