@@ -1,6 +1,6 @@
 {
   "name": "starter-themes",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Theme management for TanStack Start apps. System preference, no flash, cross-tab sync.",
   "type": "module",
   "main": "./dist/index.cjs",
